@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GerenciamentoEstacionamentoDIO", "GerenciamentoEstacionamentoDIO.csproj", "{56451AE0-579B-447A-B81B-3C58904A1168}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56451AE0-579B-447A-B81B-3C58904A1168}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56451AE0-579B-447A-B81B-3C58904A1168}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56451AE0-579B-447A-B81B-3C58904A1168}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56451AE0-579B-447A-B81B-3C58904A1168}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {20520AE6-AD32-4137-AF1C-C8593F6084CB}
+	EndGlobalSection
+EndGlobal

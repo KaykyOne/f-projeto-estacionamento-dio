@@ -1,0 +1,14 @@
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\bin\Debug\net8.0\GerenciamentoEstacionamentoDIO.exe
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\bin\Debug\net8.0\GerenciamentoEstacionamentoDIO.deps.json
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\bin\Debug\net8.0\GerenciamentoEstacionamentoDIO.runtimeconfig.json
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\bin\Debug\net8.0\GerenciamentoEstacionamentoDIO.dll
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\bin\Debug\net8.0\GerenciamentoEstacionamentoDIO.pdb
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\obj\Debug\net8.0\GerenciamentoEstacionamentoDIO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\obj\Debug\net8.0\GerenciamentoEstacionamentoDIO.AssemblyInfoInputs.cache
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\obj\Debug\net8.0\GerenciamentoEstacionamentoDIO.AssemblyInfo.cs
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\obj\Debug\net8.0\GerenciamentoEstacionamentoDIO.csproj.CoreCompileInputs.cache
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\obj\Debug\net8.0\GerenciamentoEstacionamentoDIO.dll
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\obj\Debug\net8.0\refint\GerenciamentoEstacionamentoDIO.dll
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\obj\Debug\net8.0\GerenciamentoEstacionamentoDIO.pdb
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\obj\Debug\net8.0\GerenciamentoEstacionamentoDIO.genruntimeconfig.cache
+C:\Users\kayky\source\repos\GerenciamentoEstacionamentoDIO\obj\Debug\net8.0\ref\GerenciamentoEstacionamentoDIO.dll
